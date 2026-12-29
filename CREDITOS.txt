@@ -4,6 +4,9 @@ Código de terceros incluido:
 - three.js (r160). Copyright 2010-2023 three.js authors. Licencia MIT.
 - Letra Fredoka. Copyright 2016 The Fredoka Project Authors. SIL Open Font License 1.1.
 
+Modelo de la mano:
+- Human Base Meshes 1.4.1, de Blender Studio (cuerpo realista de Dan Ulrich). Licencia CC0 (dominio público). Adaptado para este juego.
+
 Personajes, muebles, diseños de uñas, sonidos y música: hechos para este juego.
 
 Licencia MIT (three.js):
