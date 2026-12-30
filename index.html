@@ -2,25 +2,26 @@
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no"><title>MISE Nails · MISE GAMES</title>
 <meta name="description" content="Abrí tu salón de uñas en el barrio y hacelo crecer. Un juego de MISE GAMES, gratis y sin instalar nada.">
 <meta property="og:type" content="website"><meta property="og:title" content="MISE Nails · MISE GAMES"><meta property="og:description" content="Abrí tu salón de uñas en el barrio y hacelo crecer. Un juego de MISE GAMES, gratis y sin instalar nada.">
-<meta property="og:url" content="https://cantenidos-dot.github.io/mise-nails/"><meta property="og:image" content="https://cantenidos-dot.github.io/mise-nails/portada/portada.jpg?v=my8x92f6"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:url" content="https://cantenidos-dot.github.io/mise-nails/"><meta property="og:image" content="https://cantenidos-dot.github.io/mise-nails/portada/portada.jpg?v=my9g9mq0"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="portada/icono-192.png"><link rel="apple-touch-icon" href="portada/icono-180.png"><link rel="manifest" href="app.webmanifest">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="MISE Nails">
-<script>window.__dir=function(f){return f+'?v=my8x92f6'}</script><meta name="theme-color" content="#ffd3df">
-<link rel="stylesheet" href="nails.css?v=my8x92f6"></head>
+<script>window.__dir=function(f){return f+'?v=my9g9mq0'}</script><meta name="theme-color" content="#ffd3df">
+<link rel="stylesheet" href="nails.css?v=my9g9mq0"></head>
 <body>
 <canvas id="gl"></canvas>
 <div id="flotan" aria-hidden="true"></div>
 <div id="juego" hidden>
-  <div id="arriba"><button id="bNivel" class="chapa"><span id="nEst"><b id="nNum">1</b></span><span class="nd"><em id="nTxt"></em><i class="barra"><u id="nBar"></u></i></span></button><div id="plata"><svg viewBox="0 0 28 20"><rect x="1" y="1" width="26" height="18" rx="4" fill="#35b45a"/><rect x="4" y="4" width="20" height="12" rx="2.5" fill="none" stroke="#bff3cc" stroke-width="1.4"/><circle cx="14" cy="10" r="3.7" fill="#d9ffe2"/></svg><b id="din">$0</b></div><button id="bAj" class="redondo" aria-label="Ajustes"><svg viewBox="0 0 24 24"><path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="2.6"/><circle cx="8" cy="17" r="2.6"/></svg></button></div>
-  <div id="meta" role="status"></div><div id="efec"></div>
+  <div id="arriba"><button id="bNivel" class="chapa"><span id="nEst"><b id="nNum">1</b></span><span class="nd"><em><svg viewBox="0 0 32 32"><path d="M16 3l4 9 9.500 1-7 6.500 2 9.500L16 24l-8.500 5 2-9.500-7-6.500L12 12z"/></svg><b id="nRep">3,0</b></em><i class="barra"><u id="nBar"></u></i></span></button><button id="plata"><svg viewBox="0 0 28 20"><rect x="1" y="1" width="26" height="18" rx="4" fill="#35b45a"/><rect x="4" y="4" width="20" height="12" rx="2.5" fill="none" stroke="#bff3cc" stroke-width="1.4"/><circle cx="14" cy="10" r="3.7" fill="#d9ffe2"/></svg><b id="din">$0</b></button><button id="bAj" class="redondo" aria-label="Ajustes"><svg viewBox="0 0 24 24"><path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="2.6"/><circle cx="8" cy="17" r="2.6"/></svg></button></div>
+  <div id="meta" role="status"></div><div id="efec"></div><div id="aviso" role="status" hidden></div>
   <button id="vip" hidden><span id="vIco"></span><span class="vt"><b id="vT"></b><em id="vP"></em></span><span id="vB"></span></button>
+  <button id="esm" hidden><span id="eIco"><svg viewBox="0 0 32 32"><rect x="4" y="14" width="11" height="14" rx="4" fill="#ff4f9a"/><rect x="7" y="4" width="5" height="11" rx="2" fill="#33203f"/><rect x="17" y="14" width="11" height="14" rx="4" fill="#8b5cf6"/><rect x="20" y="4" width="5" height="11" rx="2" fill="#33203f"/></svg></span><span class="vt"><b id="eT"></b><em id="eP"></em></span><span id="eB"></span></button>
   <aside id="charla" aria-live="polite" hidden></aside>
   <nav id="abajo"><button id="bAca"><img id="iAca" alt=""><span></span><i class="punto"></i></button><button id="bMej"><svg viewBox="0 0 32 32"><path d="M16 3l11 12h-6v13H11V15H5z" fill="#35c46f"/><path d="M14 25V13" stroke="#a9f0c3" stroke-width="2" stroke-linecap="round"/></svg><span></span><i class="punto"></i></button><button id="bLig"><svg viewBox="0 0 32 32"><path d="M8 5H3c0 6 2 9 6 10M24 5h5c0 6-2 9-6 10" fill="none" stroke="#e59d12" stroke-width="2.600"/><path d="M8 3h16v9c0 5-3 8-8 8s-8-3-8-8z" fill="#ffc62e"/><path d="M14 20h4v4h4v4H10v-4h4z" fill="#e59d12"/><path d="M12 6v6" stroke="#fff3c4" stroke-width="2.200" stroke-linecap="round"/></svg><span></span></button></nav>
   <div id="pal"><i></i></div>
 </div>
 <div id="mano" hidden><div class="mh"><b id="mPaso"></b><div id="mPuntos"></div><div id="mPed" hidden></div></div><div class="mz"><div id="mOp" hidden></div><button id="mBoton" class="boton" hidden></button></div></div>
 <div id="fondo" hidden></div><section id="panel" hidden role="dialog" aria-modal="true"></section>
-<div id="titulo"><div class="marca"><div class="placa"><i class="luces"></i><img src="img/mise.png?v=my8x92f6" alt="MISE GAMES" width="900" height="282"><div class="games" aria-hidden="true"><b data-l="G">G</b><b data-l="A">A</b><b data-l="M">M</b><b data-l="E">E</b><b data-l="S">S</b></div></div><h1>Nails</h1><p id="tLema"></p></div><button id="bJugar" class="boton"></button></div>
-<div id="carga"><div class="placa"><i class="luces"></i><img src="img/mise.png?v=my8x92f6" alt="MISE GAMES" width="900" height="282"><div class="games" aria-hidden="true"><b data-l="G">G</b><b data-l="A">A</b><b data-l="M">M</b><b data-l="E">E</b><b data-l="S">S</b></div></div><i class="barra"><u></u></i></div>
-<script type="module" src="juego.js?v=my8x92f6"></script></body></html>
+<div id="titulo"><div class="marca"><div class="placa"><i class="luces"></i><img src="img/mise.png?v=my9g9mq0" alt="MISE GAMES" width="900" height="282"><div class="games" aria-hidden="true"><b data-l="G">G</b><b data-l="A">A</b><b data-l="M">M</b><b data-l="E">E</b><b data-l="S">S</b></div></div><h1>Nails</h1><p id="tLema"></p></div><button id="bJugar" class="boton"></button></div>
+<div id="carga"><div class="placa"><i class="luces"></i><img src="img/mise.png?v=my9g9mq0" alt="MISE GAMES" width="900" height="282"><div class="games" aria-hidden="true"><b data-l="G">G</b><b data-l="A">A</b><b data-l="M">M</b><b data-l="E">E</b><b data-l="S">S</b></div></div><i class="barra"><u></u></i></div>
+<script type="module" src="juego.js?v=my9g9mq0"></script></body></html>
