@@ -4,6 +4,7 @@ Código de terceros incluido:
 - three.js (r160). Copyright 2010-2023 three.js authors. Licencia MIT.
 - Letra Fredoka. Copyright 2016 The Fredoka Project Authors. SIL Open Font License 1.1.
 - Letra Lilita One, de Juan Montoreano. SIL Open Font License 1.1.
+- Letra Caveat. Copyright 2014 The Caveat Project Authors. SIL Open Font License 1.1.
 
 Modelo de la mano:
 - Human Base Meshes 1.4.1, de Blender Studio (cuerpo realista de Dan Ulrich). Licencia CC0 (dominio público). Adaptado para este juego.
