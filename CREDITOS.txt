@@ -8,7 +8,7 @@ Código de terceros incluido:
 - Letra Bodoni Moda. Copyright 2020 The Bodoni Moda Project Authors. SIL Open Font License 1.1.
 - Letra Barlow Condensed. Copyright 2017 The Barlow Project Authors. SIL Open Font License 1.1.
 
-Modelo de la mano:
+Modelo de la mano y del pie:
 - Human Base Meshes 1.4.1, de Blender Studio (cuerpo realista de Dan Ulrich). Licencia CC0 (dominio público). Adaptado para este juego.
 
 Grabaciones de sonido, todas con licencia CC0 (dominio público), recortadas y mezcladas para este juego:
